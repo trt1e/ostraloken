@@ -195,3 +195,6 @@
 
 >>Hear_me_out: Sluta cykla så sent som möjligt
 >>Beskrivning: Roligt att utmana ödet på isen
+
+>>Hear_me_out: Vector (dumma mig)
+>>Beskrivning: oh yeah!
