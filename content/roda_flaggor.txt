@@ -60,3 +60,12 @@
 
 >>Rod_flagga: Folk som inte kan gå i matsalstrappan! //gammal elev!
 >>Beskrivning: 
+
+>>Rod_flagga: Att tuben blir 6 minuter sen p.g.a. ”hala spår”
+>>Beskrivning: Det är bara duggregn, ge er.
+
+>>Rod_flagga: Allt
+>>Beskrivning: Det är bara så //En person som är allt-utom-röd-färgblind
+
+>>Rod_flagga: Att det inte finns köttfärspiroger i caféet
+>>Beskrivning: Köttfärspiroger(speaks for itself)

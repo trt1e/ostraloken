@@ -198,3 +198,12 @@
 
 >>Hear_me_out: Vector (dumma mig)
 >>Beskrivning: oh yeah!
+
+>>Hear_me_out: Julen
+>>Beskrivning: Julen är här, i våra mörka tider
+
+>>Hear_me_out: Tavlorna i A-huset
+>>Beskrivning: Finna fåglar???
+
+>>Hear_me_out: Finska marmeladkulor
+>>Beskrivning: Fett gott
