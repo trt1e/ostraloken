@@ -317,7 +317,7 @@ def copy_over_images(output_type: list, gen_type: list):
 
                                                         currant_y += 90
                                                         
-                                                        if new_article_number >= 6: # on the fith run
+                                                        if new_article_number >= 7: # on the fith run
                                                             break
                                                         
                                         draw_insta_utgava_image.text((70, currant_y), "● Och mycket mer!", (255, 255, 255), font=insta_font)
