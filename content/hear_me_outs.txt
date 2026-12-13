@@ -207,3 +207,6 @@
 
 >>Hear_me_out: Finska marmeladkulor
 >>Beskrivning: Fett gott
+
+>>Hear_me_out: Glögg
+>>Beskrivning: Beroendeframkallande

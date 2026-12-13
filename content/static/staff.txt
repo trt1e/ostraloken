@@ -34,11 +34,13 @@
 >>Epost: 
 >>Bild_källa: https://ostraloken.se/images/people/David.webp
 
->>Namn: Elliot Sandström
->>Beskrivning: För att säkerställa att alla viktiga ögonblick i Östra Lökens historia plåtas finns Elliot Sandström där med kameran ute. Han har också skrivit en och annan artikel.
->>Titel: Fotograf & skribent
->>Epost: elliot.sandström@ostraloken.se
->>Bild_källa: https://ostraloken.se/images/people/Elliot.webp
+/~
+
+>->Namn: Elliot Sandström
+>->Beskrivning: För att säkerställa att alla viktiga ögonblick i Östra Lökens historia plåtas finns Elliot Sandström där med kameran ute. Han har också skrivit en och annan artikel.
+>->Titel: Fotograf & skribent
+>->Epost: elliot.sandström@ostraloken.se
+>->Bild_källa: https://ostraloken.se/images/people/Elliot.webp
 
 >->Namn: Miguel Aguirre Castillo
 >->Beskrivning: I rollen som Tiktok-ansvarig hittar vi Miguel Aguirre Castillo. Med en förmåga att nå ut till unga sköter han kontot genom att ladda upp då och då.
